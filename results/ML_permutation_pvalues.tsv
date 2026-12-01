@@ -1,0 +1,17 @@
+scheme	statistic	real	r	N	p
+stratified	Lasso_accuracy	1	0	199	0.005
+stratified	Lasso_AUC	1	2	199	0.015
+stratified	ElasticNet_accuracy	1	0	199	0.005
+stratified	ElasticNet_AUC	1	0	199	0.005
+stratified	PLSDA_accuracy	1	0	199	0.005
+stratified	PLSDA_AUC	1	0	199	0.005
+stratified	RandomForest_accuracy	1	0	199	0.005
+stratified	RandomForest_AUC	1	0	199	0.005
+unrestricted	Lasso_accuracy	1	9	461	0.0216
+unrestricted	Lasso_AUC	1	14	461	0.0325
+unrestricted	ElasticNet_accuracy	1	1	461	0.0043
+unrestricted	ElasticNet_AUC	1	1	461	0.0043
+unrestricted	PLSDA_accuracy	1	1	461	0.0043
+unrestricted	PLSDA_AUC	1	3	461	0.0087
+unrestricted	RandomForest_accuracy	1	1	461	0.0043
+unrestricted	RandomForest_AUC	1	2	461	0.0065

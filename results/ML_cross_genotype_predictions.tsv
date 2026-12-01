@@ -1,0 +1,12 @@
+direction	sample	truth	Lasso	ElasticNet	PLSDA	RandomForest
+WT -> BRL3	BRL3_Drought_Rep1	drought	1	0.9977	1.0842	0.957
+WT -> BRL3	BRL3_Drought_Rep2	drought	0.9895	0.9749	0.8519	0.803
+WT -> BRL3	BRL3_Drought_Rep3	drought	0.9734	0.9714	0.8391	0.792
+WT -> BRL3	BRL3_Watered_Rep1	watered	0.0033	0.0063	0.0117	0.023
+WT -> BRL3	BRL3_Watered_Rep3	watered	0.9738	0.0092	0.0477	0.049
+BRL3 -> WT	WT_Drought_Rep1	drought	0.0095	0.959	0.7795	0.788
+BRL3 -> WT	WT_Drought_Rep2	drought	0.986	0.9858	0.8877	0.855
+BRL3 -> WT	WT_Drought_Rep3	drought	0.0077	0.9867	0.8884	0.822
+BRL3 -> WT	WT_Watered_Rep1	watered	0.0072	0.1363	0.2995	0.271
+BRL3 -> WT	WT_Watered_Rep2	watered	0.0065	0.0318	0.1522	0.163
+BRL3 -> WT	WT_Watered_Rep3	watered	0.0079	0.3703	0.4264	0.528

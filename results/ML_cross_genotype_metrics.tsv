@@ -1,0 +1,9 @@
+direction	model	accuracy	sensitivity	specificity	AUC
+WT -> BRL3	Lasso	0.8	1	0.5	0.833
+WT -> BRL3	ElasticNet	1	1	1	1
+WT -> BRL3	PLSDA	1	1	1	1
+WT -> BRL3	RandomForest	1	1	1	1
+BRL3 -> WT	Lasso	0.667	0.333	1	0.889
+BRL3 -> WT	ElasticNet	1	1	1	1
+BRL3 -> WT	PLSDA	1	1	1	1
+BRL3 -> WT	RandomForest	0.833	1	0.667	1

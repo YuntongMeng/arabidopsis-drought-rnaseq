@@ -1,0 +1,8 @@
+analysis	filter	accuracy	sensitivity	specificity	AUC	distinct_lasso_genes	top_lasso_genes_folds
+Lasso cross-genotype WT -> BRL3	total >= 10	0.8	1	0.5	0.833	NA	NA
+Lasso cross-genotype WT -> BRL3	>= 10 reads in >= 3 samples	0.8	0.667	1	1	NA	NA
+Lasso cross-genotype BRL3 -> WT	total >= 10	0.667	0.333	1	0.889	NA	NA
+Lasso cross-genotype BRL3 -> WT	>= 10 reads in >= 3 samples	0.833	1	0.667	0.889	NA	NA
+Lasso LOOCV, condition	total >= 10	1	1	1	1	25	AT1G33880 (10), AT1G60110 (10), AT5G65990 (9), AT5G47650 (7), AT1G05700 (3), AT1G50050 (2)
+Lasso LOOCV, condition	>= 10 reads in >= 3 samples	1	1	1	1	24	AT1G60110 (11), AT1G50050 (10), AT5G47650 (10), AT5G65990 (9), AT1G05700 (4), AT2G44060 (2)
+Lasso LOOCV, genotype without BRL3	>= 10 reads in >= 3 samples	1	1	1	1	26	AT2G01430 (11), AT5G61980 (11), AT5G06980 (7), AT1G20160 (6), AT4G35830 (5)

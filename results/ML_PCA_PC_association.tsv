@@ -1,0 +1,5 @@
+PC	variance_explained_pct	R2_condition	R2_genotype
+PC1	68	0.97	0.001
+PC2	16.2	0.011	0.875
+PC3	6.3	0.006	0.094
+PC4	3.4	0	0
