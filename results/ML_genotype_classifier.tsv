@@ -1,0 +1,3 @@
+features	accuracy	sensitivity	specificity	AUC	BRL3_selected_folds	top_lasso_genes_folds
+all genes	1	1	1	1	1	AT2G01430 (11), AT5G61980 (9), AT2G06475 (8), AT1G31870 (4), AT4G35830 (4)
+without AT3G13380 (BRL3)	1	1	1	1	NA	AT2G01430 (11), AT5G61980 (9), AT2G06475 (8), AT5G06980 (5), AT1G31870 (4)

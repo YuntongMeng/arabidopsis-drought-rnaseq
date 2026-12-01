@@ -1,0 +1,5 @@
+model	accuracy	sensitivity	specificity	AUC	perm_p_accuracy_stratified	perm_p_AUC_stratified	perm_p_accuracy_unrestricted	perm_p_AUC_unrestricted
+Lasso	1	1	1	1	0.005	0.015	0.0216	0.0325
+ElasticNet	1	1	1	1	0.005	0.005	0.0043	0.0043
+PLSDA	1	1	1	1	0.005	0.005	0.0043	0.0087
+RandomForest	1	1	1	1	0.005	0.005	0.0043	0.0065
